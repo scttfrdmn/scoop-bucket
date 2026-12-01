@@ -1,12 +1,12 @@
 {
-    "version": "0.46.0",
+    "version": "0.47.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scttfrdmn/cargoship/releases/download/v0.46.0/cargoship_0.46.0_windows_x86_64.tar.gz",
+            "url": "https://github.com/scttfrdmn/cargoship/releases/download/v0.47.0/cargoship_0.47.0_windows_x86_64.tar.gz",
             "bin": [
                 "cargoship.exe"
             ],
-            "hash": "1617fed124f83a15007d208521c07de7fe45aac62de42e58c7c52f07d14f0738"
+            "hash": "9b326101c5bc38582ba55221b764e96f4d16499a5c6b4fb37a2a71ed62d6f1a7"
         }
     },
     "homepage": "https://github.com/scttfrdmn/cargoship",
