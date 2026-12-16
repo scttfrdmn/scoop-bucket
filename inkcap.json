@@ -1,12 +1,12 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scttfrdmn/inkcap/releases/download/v0.8.0/inkcap_0.8.0_windows_amd64.zip",
+            "url": "https://github.com/scttfrdmn/inkcap/releases/download/v0.9.0/inkcap_0.9.0_windows_amd64.zip",
             "bin": [
                 "inkcap.exe"
             ],
-            "hash": "325d95e0365df2a563678e236a3d3692d5cdc23a75ad082cefd0f6b9bfb6a418"
+            "hash": "b514b2f91edb456af9041f4312799a7ead8c98ac33d9c981817fb1e783a34df6"
         }
     },
     "homepage": "https://github.com/scttfrdmn/inkcap",
